@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRREAD ZONA UNO A.C. - Centro de Rehabilitación en Cuautla, Morelos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+     /* ===== VARIABLES DE COLOR ===== */
+     :root {
+        --primary-color: #6a11cb; /* Púrpura vibrante */
+        --secondary-color: #2575fc; /* Azul vibrante */
+        --accent-color: #ff6f61; /* Naranja */
+        --light-color: #f3f4f6; /* Gris claro */
+        --dark-color: #1f2937; /* Gris oscuro */
+        --white: #ffffff;
+        --text-color: #333333;
+        --shadow-color: rgba(0, 0, 0, 0.1);
+        --radius-md: 8px;
+        --space-md: 1rem;
+        --space-lg: 1.5rem;
+        --transition-fast: 0.3s ease;
+    }
+
+    /* ===== RESET Y ESTILOS BASE ===== */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        color: var(--text-color);
+        background-color: var(--light-color);
+        line-height: 1.6;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Poppins', sans-serif;
+        font-weight: 700;
+        color: var(--dark-color);
+    }
+
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: var(--transition-fast);
+    }
+
+    a:hover {
+        color: var(--secondary-color);
+    }
+
+    .btn {
+        display: inline-block;
+        padding: var(--space-md) var(--space-lg);
+        border-radius: var(--radius-md);
+        font-weight: 600;
+        text-align: center;
+        cursor: pointer;
+        transition: var(--transition-fast);
+        box-shadow: 0 4px 6px var(--shadow-color);
+    }
+
+    .btn-primary {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: var(--white);
+    }
+
+    .btn-primary:hover {
+        background: var(--accent-color);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-outline {
+        background: transparent;
+        color: var(--primary-color);
+        border: 2px solid var(--primary-color);
+    }
+
+    .btn-outline:hover {
+        background: var(--primary-color);
+        color: var(--white);
+    }
+
+    /* ===== SECCIONES ===== */
+
+    /* HERO SECTION */
+    .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1505751172876-fa1923c5c528?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+        color: var(--white);
+        text-align: center;
+        padding: 100px 0;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: var(--space-lg);
+        text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+        margin-bottom: var(--space-lg);
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto var(--space-lg);
+    }
+
+    .cta-buttons {
+        display: flex;
+        justify-content: center;
+        gap: var(--space-lg);
+        flex-wrap: wrap;
+    }
+
+    /* ABOUT SECTION */
+    .section {
+        padding: 80px 0;
+        background-color: var(--light-color);
+    }
+
+    .section-title h2 {
+        font-size: 2.5rem;
+        margin-bottom: var(--space-lg);
+        color: var(--primary-color);
+        text-align: center;
+    }
+
+    .section-title h2::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 4px;
+        background-color: var(--accent-color);
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: var(--space-lg);
+    }
+
+    .service-card {
+        background-color: var(--white);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        box-shadow: 0 4px 6px var(--shadow-color);
+        transition: var(--transition-fast);
+    }
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .service-icon {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: var(--white);
+        font-size: 2.5rem;
+        padding: var(--space-lg);
+        text-align: center;
+    }
+
+    .service-content {
+        padding: var(--space-lg);
+    }
+
+    .service-content h3 {
+        color: var(--primary-color);
+        margin-bottom: var(--space-md);
+        font-size: 1.3rem;
+    }
+
+    /* ===== DISEÑO RESPONSIVO ===== */
+    @media (max-width: 768px) {
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .hero h1 {
+            font-size: 2rem;
+        }
+
+        .hero h2 {
+            font-size: 1.4rem;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+        }
+    }  
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <div class="logo-placeholder">
+                    <img src="imagenes de el centro/logo.png" alt="Logo CRREAD">
+                </div>
+                <div class="logo-text">
+                    <h1>CRREAD ZONA UNO A.C.</h1>
+                    <p>Cuautla, Morelos</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#adiccion">Adicción</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#talleres">Talleres</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>CRREAD ZONA UNO A.C.</h1>
+            <h2>Centro de Rehabilitación y Recuperación para Enfermos de Alcoholismo y Drogadicción</h2>
+            <p>En CRREAD ZONA UNO A.C. Cuautla Morelos, trabajamos con responsabilidad, vocación y entrega para brindar una oportunidad real de cambio a quienes luchan contra las adicciones.</p>
+            <div class="cta-buttons">
+                <a href="#admission-form" class="btn btn-primary" id="open-admission-form">Solicita tu ingreso hoy mismo</a>
+                <a href="#contacto" class="btn btn-outline">Contacta con nosotros</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Transformando vidas desde el corazón de Morelos</h3>
+                    <p>Somos una institución comprometida con la recuperación integral de nuestros usuarios, guiándolos con respeto, empatía y herramientas efectivas para reconstruir sus vidas.</p>
+                    <p>Contamos con un equipo profesional y un programa estructurado que ha demostrado resultados positivos a lo largo de los años. Aquí, cada persona es bienvenida con dignidad y esperanza, porque creemos firmemente que <strong>sí es posible volver a empezar</strong>.</p>
+                    <p>Nuestro trabajo se basa en la <strong>empatía, la disciplina, el respeto, la orientación profesional y el compromiso humano</strong> con cada residente y su familia. Porque creemos que <strong>todos merecen una segunda oportunidad</strong>.</p>
+                </div>
+                <div class="about-image">
+                    <img src="imagenes de el centro/Adiccionesfondo.jpg" alt="Equipo de CRREAD ZONA UNO">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Historia</h2>
+            </div>
+            <div class="founder-content">
+                <div class="founder-image">
+                    <img src="imagenes de el centro/DON DANIEL FLORES.jpg" alt="Daniel López Flores, fundador de CRREAD">
+                </div>
+                <div class="founder-text">
+                    <h3>Daniel López Flores - Fundador de CRREAD</h3>
+                    <p>La organización <strong>CRREAD</strong> fue fundada en el año <strong>1988</strong> por el señor <strong>Daniel López Flores</strong>, un hombre que, tras superar su propia experiencia con la adicción, decidió dedicar su vida a ayudar a quienes atravesaban el mismo sufrimiento.</p>
+                    <p>Comenzó en espacios humildes, con pocos recursos pero con una convicción firme: <strong>"el ser humano puede cambiar si se le da una oportunidad real"</strong>.</p>
+                    <p>A lo largo de los años, su visión creció hasta convertirse en una red nacional de centros CRREAD, presentes en diversos estados del país, reconocidos por su modelo comunitario de rehabilitación, su trabajo ético y su compromiso con el cambio social.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Section -->
+    <section class="director">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Director</h2>
+            </div>
+            <div class="director-box">
+                <div class="director-image">
+                    <img src="imagenes de el centro/leazet.jpeg" alt="Leazet Juventino Moreno Plascencia">
+                </div>
+                <h3>Leazet Juventino Moreno Plascencia</h3>
+                <h4>Director General del Centro de Rehabilitación</h4>
+                <p>En la sucursal de <strong>CRREAD ZONA UNO A.C., Cuautla, Morelos</strong>, el director responsable es el <strong>Lic. Leazet Juventino Moreno Plascencia</strong>.</p>
+                <p>El director es el encargado de supervisar el funcionamiento integral del centro, coordinar al equipo de trabajo, vigilar el cumplimiento de los estándares terapéuticos, y mantener un ambiente seguro, estructurado y humano. Su liderazgo es fundamental para garantizar que cada residente reciba una atención digna, oportuna y transformadora.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Addiction Info -->
+    <section class="section" id="adiccion">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Qué es la Adicción?</h2>
+            </div>
+            <div class="addiction-info">
+                <div class="info-box">
+                    <h3><i class="fas fa-info-circle"></i> Definición</h3>
+                    <p>La <strong>adicción</strong> es una <strong>enfermedad crónica, progresiva y recurrente</strong> que afecta el <strong>cerebro y el comportamiento de las personas</strong>, alterando su manera de pensar, sentir y actuar. Se manifiesta como una <strong>necesidad compulsiva</strong> e incontrolable de consumir una sustancia o de realizar una conducta repetitiva, a pesar de las consecuencias negativas.</p>
+                    <p>La adicción <strong>no es una debilidad de carácter ni una falta de voluntad</strong>. Es una afección médica compleja que involucra múltiples factores: genéticos, emocionales, sociales y ambientales.</p>
+                </div>
+                <div class="info-box">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Señales comunes</h3>
+                    <ul>
+                        <li><strong>Pérdida de control</strong> sobre el uso o consumo</li>
+                        <li><strong>Negación</strong> del problema o minimización de sus consecuencias</li>
+                        <li><strong>Tolerancia creciente</strong>, es decir, necesidad de consumir más para obtener el mismo efecto</li>
+                        <li><strong>Síntomas de abstinencia</strong> cuando se intenta dejar la sustancia</li>
+                        <li>Aislamiento social, descuido personal y conflictos familiares</li>
+                        <li>Abandono de responsabilidades y cambios en la conducta</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3><i class="fas fa-lightbulb"></i> ¿Por qué es tan difícil dejar una adicción?</h3>
+                    <p>Porque la adicción no solo involucra el cuerpo, sino también la mente y las emociones. El cerebro genera una dependencia al efecto placentero o evasivo de la sustancia o conducta, y con el tiempo se modifica su estructura y funcionamiento.</p>
+                    <p>Por eso, dejar una adicción requiere mucho más que "fuerza de voluntad": necesita <strong>tratamiento especializado, contención emocional, herramientas terapéuticas, apoyo social y tiempo</strong>.</p>
+                </div>
+            </div>
+            <div class="info-box">
+                <h3><i class="fas fa-seedling"></i> La recuperación sí es posible</h3>
+                <p>En <strong>CRREAD ZONA UNO A.C.</strong>, entendemos que <strong>la adicción no define a la persona</strong>. A través de un modelo de tratamiento integral, ofrecemos a nuestros usuarios la oportunidad de <strong>reconstruir sus vidas</strong>, sanar sus relaciones y desarrollar nuevas formas de vivir libres de consumo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+            </div>
+            <p class="section-subtitle" style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Ofrecemos un programa de rehabilitación estructurado, humanista y multidisciplinario, que atiende de forma integral a las personas que luchan contra las adicciones.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Atención Psicológica Profesional</h3>
+                        <ul>
+                            <li><strong>Terapia Psicológica Individual:</strong> Espacios confidenciales con psicólogos capacitados.</li>
+                            <li><strong>Terapia Psicológica Grupal:</strong> Sesiones colectivas en ambiente guiado por un profesional.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Consejería Profesional</h3>
+                        <ul>
+                            <li><strong>Consejería Individual:</strong> Orientación uno a uno con consejeros capacitados.</li>
+                            <li><strong>Consejería Grupal:</strong> Reuniones terapéuticas coordinadas.</li>
+                            <li><strong>Consejería Familiar:</strong> Intervenciones para reconstruir vínculos familiares.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Formación en Valores y Reflexión</h3>
+                        <ul>
+                            <li><strong>Lectura y análisis de textos:</strong> Desarrollo personal, autocuidado y vida saludable.</li>
+                            <li><strong>Dinámicas de introspección:</strong> Reflexión sobre historia de vida y decisiones.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Actividades Recreativas y Educativas</h3>
+                        <ul>
+                            <li><strong>Cine Debate:</strong> Películas con temáticas relacionadas a la superación personal.</li>
+                            <li><strong>Talleres de expresión artística:</strong> Pintura, dibujo, escritura o música.</li>
+                            <li><strong>Actividades lúdicas:</strong> Juegos y dinámicas grupales.</li>
+                            <li><strong>Alberca recreativa:</strong> Espacio para esparcimiento, relajación y socialización.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-life-ring"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Habilidades para la vida</h3>
+                        <ul>
+                            <li><strong>Talleres de habilidades psicosociales:</strong> Comunicación asertiva, gestión de emociones.</li>
+                            <li><strong>Preparación para la reintegración social:</strong> Reconstrucción de planes de vida.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Atención médica básica</h3>
+                        <ul>
+                            <li><strong>Supervisión de salud:</strong> Control básico del estado físico.</li>
+                            <li><strong>Apoyo en procesos de desintoxicación:</strong> Acompañamiento durante abstinencia inicial.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temazcal Section -->
+    <section class="temazcal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Temazcal</h2>
+            </div>
+            <div class="temazcal-content">
+                <div class="temazcal-text">
+                    <h3>Terapia complementaria con Temazcal</h3>
+                    <p>El temazcal es un baño de vapor ancestral utilizado por diversas culturas mesoamericanas con fines terapéuticos y espirituales. Sus beneficios incluyen la desintoxicación profunda, la mejora del sistema respiratorio, el alivio de dolores musculares y articulares, y el fortalecimiento del sistema inmunológico.</p>
+                    <p>Para personas con adicciones, el temazcal puede ser una herramienta complementaria. A través de la sudoración intensa, ayuda a eliminar toxinas del cuerpo, lo que puede ser útil en procesos de recuperación. Además, el ambiente del temazcal, con su calor, oscuridad y uso de hierbas medicinales, favorece la introspección y el equilibrio emocional, aspectos clave en la rehabilitación.</p>
+                </div>
+                <div class="temazcal-image">
+                    <img src="imagenes de el centro/temazcal.jpg" alt="Temazcal en CRREAD">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshops -->
+    <section class="workshops" id="talleres">
+        <div class="container">
+            <div class="section-title">
+                <h2>Talleres que Brindamos</h2>
+            </div>
+            <p class="section-subtitle" style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Nuestros talleres ocupacionales ayudan a los residentes a desarrollar habilidades prácticas y creativas como parte de su proceso de recuperación.</p>
+            
+            <div class="workshops-grid">
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/garra.jpeg" alt="Taller de Carpintería">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Carpintería</h3>
+                        <p>Enseñamos las técnicas básicas de carpintería para crear muebles y objetos funcionales. Los participantes aprenden a trabajar con madera, usar herramientas y desarrollar proyectos prácticos.</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/hojalateria.jpeg" alt="Taller de Hojalatería">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Hojalatería</h3>
+                        <p>Los residentes aprenden a trabajar con láminas metálicas, Principalme en láminas de vehículos donde la principal tarea es buscar sacar abolladuras, lijar ,pintar y pulir los vehículos  . Este taller fomenta la precisión, paciencia y desarrollo de habilidades manuales.</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/mecanica.jpeg" alt="Taller de Mecánica">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Mecánica</h3>
+                        <p>Introducción a los principios básicos de mecánica automotriz y de maquinaria. Los participantes adquieren conocimientos útiles para el mantenimiento y reparación de vehículos.</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/manualidades.jpg" alt="Taller de Manualidades">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Manualidades</h3>
+                        <p>Espacio creativo donde se trabajan diversas técnicas artesanales como pintura, tejido, cerámica y más. Este taller ayuda a expresar emociones y desarrollar la creatividad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimonios Reales</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Llegué sin esperanza, sin fe en mí mismo. Hoy tengo trabajo, familia y, sobre todo, libertad interior. CRREAD me enseñó a vivir de nuevo.
+                    </div>
+                    <div class="testimonial-author">
+                        — Miguel, 38 años, egresado en 2021
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Nunca pensé que mi hijo se recuperaría. Hoy ayuda a otros. Esta casa salvó su vida.
+                    </div>
+                    <div class="testimonial-author">
+                        — Doña Rosa, madre de usuario
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        En CRREAD encontré más que un tratamiento, encontré una familia que me apoyó en mi proceso de recuperación.
+                    </div>
+                    <div class="testimonial-author">
+                        — Carlos, 42 años, egresado en 2020
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRREAD ZONA UNO A.C. - Centro de Rehabilitación en Cuautla, Morelos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ===== VARIABLES DE COLOR POR SECCIÓN ===== */
+        :root {
+            /* Colores generales */
+            --text-color: #333;
+            --white: #fff;
+            --gray-light: #f5f5f5;
+            --success-color: #2e7d32;
+            
+            /* Esquema de color amarillo principal */
+            --primary-color: #FFC107;
+            --secondary-color: #FFA000;
+            --accent-color: #FFD54F;
+            --light-color: #FFF8E1;
+            --dark-color: #FF8F00;
+            
+            /* Header */
+            --header-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            --header-text: var(--white);
+            
+            /* Hero Section */
+            --hero-bg: linear-gradient(rgba(255, 193, 7, 0.8), rgba(255, 160, 0, 0.8));
+            --hero-text: var(--white);
+            
+            /* About Section */
+            --about-bg: var(--white);
+            --about-title: var(--dark-color);
+            --about-text: var(--text-color);
+            
+            /* Addiction Info */
+            --addiction-bg: var(--light-color);
+            --addiction-box-bg: var(--white);
+            --addiction-title: var(--primary-color);
+            
+            /* Services */
+            --services-bg: var(--white);
+            --services-icon-bg: var(--primary-color);
+            --services-title: var(--primary-color);
+            
+            /* Founder Section */
+            --founder-bg: var(--light-color);
+            --founder-box-bg: var(--white);
+            --founder-title: var(--dark-color);
+            
+            /* Director Section */
+            --director-bg: var(--white);
+            --director-box-bg: var(--light-color);
+            --director-title: var(--dark-color);
+            
+            /* Testimonials */
+            --testimonials-bg: var(--primary-color);
+            --testimonials-text: var(--white);
+            --testimonials-card-bg: rgba(255,255,255,0.1);
+            
+            /* Videos Section */
+            --videos-bg: var(--light-color);
+            --videos-card-bg: var(--white);
+            --videos-title: var(--dark-color);
+            
+            /* Workshops */
+            --workshops-bg: var(--light-color);
+            --workshops-card-bg: var(--white);
+            --workshops-title: var(--dark-color);
+            
+            /* Assessment */
+            --assessment-bg: var(--light-color);
+            --assessment-box-bg: var(--white);
+            --assessment-title: var(--primary-color);
+            
+            /* Contact */
+            --contact-bg: var(--white);
+            --contact-title: var(--dark-color);
+            
+            /* Footer */
+            --footer-bg: var(--dark-color);
+            --footer-text: var(--white);
+            --footer-links: var(--light-color);
+            --footer-social-bg: rgba(255,255,255,0.1);
+            --footer-social-hover: var(--accent-color);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--gray-light);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--dark-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: var(--header-bg);
+            color: var(--header-text);
+            padding: 20px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* ... (otros estilos existentes) ... */
+
+        /* Videos Section */
+        .videos {
+            padding: 80px 0;
+            background-color: var(--videos-bg);
+        }
+        
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .video-card {
+            background-color: var(--videos-card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .video-description {
+            padding: 20px;
+        }
+        
+        .video-description h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .video-description p {
+            color: var(--text-color);
+        }
+
+        /* ... (resto de tus estilos existentes) ... */
+    </style>
+</head>
+<body>
+    <!-- ... (resto de tu HTML existente) ... -->
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <!-- ... contenido de testimonios ... -->
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="videos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Videos de Nuestro Centro</h2>
+            </div>
+            
+            <div class="videos-grid">
+                <!-- Video 1 -->
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="videos crread/video congreso.mp4" 
+                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+                    </div>
+                    <div class="video-description">
+                        <h3>INVITACION A EL CONGRESO</h3>
+                        <p>No faltes a el congreso Fechas = 22-23 De Agosto</p>
+                    </div>
+                </div>
+            <!-- Video 2 -->
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="videos crread/ejercicio.mp4" 
+                        frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+                    </div>
+                    <div class="video-description">
+                        <h3>ACTIVIDADES FISICAS</h3>
+                        <p>Ejercicios que realizan los compañeros</p>
+                    </div>
+                </div>
+                
+                <!-- Video 3 -->
+                <div class="video-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/watch?v=n8LUQGOe1Ks" 
+                        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+                    </div>
+                    <div class="video-description">
+                        <h3>Testimonio de recuperación</h3>
+                        <p>Historia inspiradora de uno de nuestros egresados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Eventos Próximos -->
+<section class="events-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Eventos Próximos</h2>
+        </div>
+        
+        <div class="events-grid">
+            <!-- Evento 1 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-proximo1.jpg" alt="Taller de Prevención">
+                </div>
+                <div class="event-content">
+                    <h3>Taller de Prevención</h3>
+                    <p>15 Nov 2023 - 10:00 hrs</p>
+                </div>
+            </div>
+            
+            <!-- Evento 2 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-proximo2.jpg" alt="Conferencia Magistral">
+                </div>
+                <div class="event-content">
+                    <h3>Conferencia Magistral</h3>
+                    <p>22 Nov 2023 - 16:00 hrs</p>
+                </div>
+            </div>
+            
+            <!-- Evento 3 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-proximo3.jpg" alt="Feria de la Salud">
+                </div>
+                <div class="event-content">
+                    <h3>Feria de la Salud</h3>
+                    <p>30 Nov 2023 - 9:00 hrs</p>
+                </div>
+            </div>
+            
+            <!-- Evento 4 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-proximo4.jpg" alt="Ceremonia de Graduación">
+                </div>
+                <div class="event-content">
+                    <h3>Ceremonia de Graduación</h3>
+                    <p>5 Dic 2023 - 18:00 hrs</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Eventos de la Asociación -->
+<section class="events-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Eventos de la Asociación</h2>
+        </div>
+        
+        <div class="events-grid">
+            <!-- Evento 1 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-asociacion1.jpg" alt="Aniversario CRREAD">
+                </div>
+                <div class="event-content">
+                    <h3>Aniversario CRREAD</h3>
+                    <p>12 Oct 2023</p>
+                </div>
+            </div>
+            
+            <!-- Evento 2 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-asociacion2.jpg" alt="Campaña de Donación">
+                </div>
+                <div class="event-content">
+                    <h3>Campaña de Donación</h3>
+                    <p>5 Sep 2023</p>
+                </div>
+            </div>
+            
+            <!-- Evento 3 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-asociacion3.jpg" alt="Jornada Médica">
+                </div>
+                <div class="event-content">
+                    <h3>Jornada Médica</h3>
+                    <p>20 Ago 2023</p>
+                </div>
+            </div>
+            
+            <!-- Evento 4 -->
+            <div class="event-card">
+                <div class="event-image">
+                    <img src="img/evento-asociacion4.jpg" alt="Taller para Familias">
+                </div>
+                <div class="event-content">
+                    <h3>Taller para Familias</h3>
+                    <p>15 Jul 2023</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    <!-- Self Assessment -->
+    <section class="assessment">
+        <!-- ... contenido existente ... -->
+    </section>
+
+    <!-- Self Assessment -->
+    <section class="assessment">
+        <!-- ... contenido de autoevaluación ... -->
+    </section>
+
+    <!-- ... (resto de tu HTML existente) ... -->
+</body>
+</html>
+    <!-- Self Assessment -->
+    <section class="assessment">
+        <div class="container">
+            <div class="assessment-box">
+                <h3>¿Necesitas ayuda? Hazte estas preguntas</h3>
+                <div class="assessment-questions">
+                    <div class="question">
+                        <p>1. ¿Sientes que has perdido el control sobre tu consumo?</p>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Te has alejado de tu familia, trabajo o amigos por consumir?</p>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿Has intentado dejarlo, sin lograrlo?</p>
+                    </div>
+                    <div class="question">
+                        <p>4. ¿Consumes más cantidad o con más frecuencia de lo que planeabas?</p>
+                    </div>
+                    <div class="question">
+                        <p>5. ¿Has tenido problemas legales, económicos o de salud debido al consumo?</p>
+                    </div>
+                </div>
+                <p style="margin-bottom: 20px;">Si respondiste "sí" a más de 3 preguntas, podrías necesitar ayuda profesional.</p>
+                <a href="#admission-form" class="btn btn-primary" id="open-admission-form-2">Inicia tu evaluación ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contacto</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Visítanos o contáctanos</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Carretera poblado a el hospital #79, Col. 10 de abril, Cuautla, Morelos</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Director: 735-136-66-06 / Secretario: 777-515-80-30</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span>crreadleazet01@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.23456789!2d-98.9546789!3d18.8123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDQ4JzQ0LjQiTiA5OMKwNTcnMTYuOCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-placeholder">
+                            <img src="imagenes de el centro/frente.jpg" alt="Logo CRREAD">
+                        </div>
+                        <h3>CRREAD ZONA UNO A.C.</h3>
+                        <p>Centro de Rehabilitación y Recuperación para Enfermos de Alcoholismo y Drogadicción</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-links">
+                        <h4>Enlaces rápidos</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#nosotros">Nosotros</a></li>
+                            <li><a href="#adiccion">Adicción</a></li>
+                            <li><a href="#servicios">Servicios</a></li>
+                            <li><a href="#talleres">Talleres</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-links">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> Cuautla, Morelos</li>
+                            <li><i class="fas fa-phone-alt"></i> 735-136-66-06</li>
+                            <li><i class="fas fa-envelope"></i> crreadleazet01@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-social">
+                        <h4>Síguenos</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/profile.php?id=61559995748026" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/crreadzonauno_a.c_cuautla/"_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/527351366606" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CRREAD ZONA UNO A.C. - Todos los derechos reservados</p>
+                <p>"La recuperación es posible cuando hay voluntad, apoyo y un camino claro. En CRREAD ZONA UNO A.C., ese camino comienza contigo."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admission Form Modal -->
+    <div class="modal" id="admission-form">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h3 class="modal-title">Solicitud de Ingreso - CRREAD ZONA UNO A.C.</h3>
+            <p class="modal-subtitle">"Por favor completa este formulario para iniciar tu proceso de admisión. Toda la información será tratada con absoluta confidencialidad."</p>
+            
+            <form id="admission-form-data">
+                <div class="form-group">
+                    <label for="full-name">Nombre completo del solicitante</label>
+                    <input type="text" id="full-name" name="full-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Edad del solicitante</label>
+                    <input type="number" id="age" name="age" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Sexo</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                        <option value="otro">Prefiero no decirlo</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone-number">Teléfono de contacto (celular o fijo)</label>
+                    <input type="tel" id="phone-number" name="phone-number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email-optional">Correo electrónico (opcional)</label>
+                    <input type="email" id="email-optional" name="email-optional">
+                </div>
+                
+                <div class="form-group">
+                    <label for="applicant-type">¿Es usted quien busca ayuda o está llenando este formulario para otra persona?</label>
+                    <select id="applicant-type" name="applicant-type" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="yo">Soy la persona que busca ayuda</option>
+                        <option value="familiar">Soy familiar/amigo</option>
+                        <option value="institucion">Soy autoridad o institución</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="patient-name-group" style="display: none;">
+                    <label for="patient-name">Nombre de la persona que requiere atención</label>
+                    <input type="text" id="patient-name" name="patient-name">
+                </div>
+                
+                <div class="form-group" id="patient-age-group" style="display: none;">
+                    <label for="patient-age">Edad aproximada de la persona a ingresar</label>
+                    <input type="number" id="patient-age" name="patient-age">
+                </div>
+                
+                <div class="form-group">
+                    <label for="addiction-type">¿Qué tipo de adicción presenta la persona?</label>
+                    <select id="addiction-type" name="addiction-type" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="alcohol">Alcohol</option>
+                        <option value="drogas">Drogas</option>
+                        <option value="ambas">Ambas</option>
+                        <option value="no-seguro">No estoy seguro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="drugs-specify-group" style="display: none;">
+                    <label for="drugs-specify">Especifique qué tipo de drogas</label>
+                    <input type="text" id="drugs-specify" name="drugs-specify">
+                </div>
+                
+                <div class="form-group">
+                    <label for="consumption-time">Tiempo aproximado de consumo</label>
+                    <input type="text" id="consumption-time" name="consumption-time" placeholder="Ej. '2 años', 'Desde los 18'" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="previous-treatment">¿La persona ha estado en rehabilitación anteriormente?</label>
+                    <select id="previous-treatment" name="previous-treatment" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="si">Sí</option>
+                        <option value="no">No</option>
+                        <option value="no-se">No sé</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="reason">Motivo por el cual solicita el ingreso</label>
+                    <textarea id="reason" name="reason" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="voluntary">¿Hay disposición para recibir tratamiento de forma voluntaria?</label>
+                    <select id="voluntary" name="voluntary" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="si">Sí</option>
+                        <option value="no">No</option>
+                        <option value="parcial">Parcial / depende de la situación</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="observations">Observaciones adicionales o información importante que quieras compartir</label>
+                    <textarea id="observations" name="observations"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="contact-permission" name="contact-permission" required>
+                        Sí, autorizo el contacto vía teléfono o WhatsApp
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Enviar solicitud</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content" style="text-align: center;">
+            <button class="close-modal">&times;</button>
+            <div style="font-size: 4rem; color: var(--success-color); margin-bottom: 20px;">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title">¡Gracias por confiar en nosotros!</h3>
+            <p style="margin-bottom: 20px;">Hemos recibido tu solicitud y nos pondremos en contacto contigo lo antes posible.</p>
+            <p>En caso de emergencia, también puedes llamarnos directamente al <strong>735-136-66-06</strong>.</p>
+        </div>
+    </div>
+
+    <script>
+        // Toggle admission form fields based on applicant type
+        document.getElementById('applicant-type').addEventListener('change', function() {
+            const patientNameGroup = document.getElementById('patient-name-group');
+            const patientAgeGroup = document.getElementById('patient-age-group');
+            
+            if (this.value === 'familiar' || this.value === 'institucion') {
+                patientNameGroup.style.display = 'block';
+                patientAgeGroup.style.display = 'block';
+                document.getElementById('patient-name').required = true;
+                document.getElementById('patient-age').required = true;
+            } else {
+                patientNameGroup.style.display = 'none';
+                patientAgeGroup.style.display = 'none';
+                document.getElementById('patient-name').required = false;
+                document.getElementById('patient-age').required = false;
+            }
+        });
+
+        // Toggle drug specification field
+        document.getElementById('addiction-type').addEventListener('change', function() {
+            const drugsSpecifyGroup = document.getElementById('drugs-specify-group');
+            
+            if (this.value === 'drogas') {
+                drugsSpecifyGroup.style.display = 'block';
+                document.getElementById('drugs-specify').required = true;
+            } else {
+                drugsSpecifyGroup.style.display = 'none';
+                document.getElementById('drugs-specify').required = false;
+            }
+        });
+
+        // Modal handling
+        const openAdmissionButtons = document.querySelectorAll('[id^="open-admission-form"]');
+        const admissionModal = document.getElementById('admission-form');
+        const successModal = document.getElementById('success-modal');
+        const closeButtons = document.querySelectorAll('.close-modal');
+
+        openAdmissionButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                admissionModal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        closeButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                admissionModal.style.display = 'none';
+                successModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        window.addEventListener('click', function(e) {
+            if (e.target === admissionModal) {
+                admissionModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+            if (e.target === successModal) {
+                successModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Form submission
+        document.getElementById('admission-form-data').addEventListener('submit', function(e) {
+            e.preventDefault();
+            admissionModal.style.display = 'none';
+            successModal.style.display = 'block';
+            this.reset();
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

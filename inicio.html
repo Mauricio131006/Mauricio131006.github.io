@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRREAD ZONA UNO A.C. - Centro de Rehabilitación en Cuautla, Morelos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+
+    /* Alberca Section */
+    .alberca {
+        background-color: var(--light-color);
+        padding: 80px 0;
+    }
+
+    .alberca-content {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+
+    .alberca-image {
+        flex: 1;
+        min-width: 300px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .alberca-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.5s ease;
+    }
+
+    .alberca-image:hover img {
+        transform: scale(1.05);
+    }
+
+    .alberca-text {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .alberca-text h3 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: var(--primary-color);
+    }
+
+    .alberca-text p {
+        margin-bottom: 20px;
+        font-size: 1.1rem;
+        color: var(--text-color);
+    }
+       
+    /* ===== VARIABLES DE COLOR POR SECCIÓN ===== */
+        :root {
+            /* Colores generales */
+            --text-color: #333;
+            --white: #fff;
+            --gray-light: #f5f5f5;
+            --success-color: #2e7d32;
+            
+            /* Esquema de color amarillo principal */
+            --primary-color: #2ef2c4;
+            --secondary-color: #071ff2;
+            --accent-color: #FFD54F;
+            --light-color: #FFF8E1;
+            --dark-color: #FF8F00;
+            
+            /* Header */
+            --header-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            --header-text: var(--white);
+            
+            /* Hero Section */
+            --hero-bg: linear-gradient(rgba(135, 133, 129, 0.8), rgba(226, 12, 162, 0));
+            --hero-text: var(--white);
+            
+            /* About Section */
+            --about-bg: var(--white);
+            --about-title: var (--dark-color);
+            --about-text: var(--text-color);
+            
+            /* Addiction Info */
+            --addiction-bg: var(--light-color);
+            --addiction-box-bg: var(--white);
+            --addiction-title: var(--primary-color);
+            
+            /* Services */
+            --services-bg: var(--white);
+            --services-icon-bg: var(--primary-color);
+            --services-title: var(--primary-color);
+            
+            /* Founder Section */
+            --founder-bg: var(--light-color);
+            --founder-box-bg: var(--white);
+            --founder-title: var(--dark-color);
+            
+            /* Director Section */
+            --director-bg: var(--white);
+            --director-box-bg: var(--light-color);
+            --director-title: var(--dark-color);
+            
+            /* Testimonials */
+            --testimonials-bg: var(--primary-color);
+            --testimonials-text: var(--white);
+            --testimonials-card-bg: rgba(255,255,255,0.1);
+            
+            /* Workshops */
+            --workshops-bg: var(--light-color);
+            --workshops-card-bg: var(--white);
+            --workshops-title: var(--dark-color);
+            
+            /* Assessment */
+            --assessment-bg: var(--light-color);
+            --assessment-box-bg: var(--white);
+            --assessment-title: var(--primary-color);
+            
+            /* Contact */
+            --contact-bg: var(--white);
+            --contact-title: var(--dark-color);
+            
+            /* Footer */
+            --footer-bg: var(--dark-color);
+            --footer-text: var(--white);
+            --footer-links: var(--light-color);
+            --footer-social-bg: rgba(255,255,255,0.1);
+            --footer-social-hover: var(--accent-color);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var (--gray-light);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var (--dark-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: var(--header-bg);
+            color: var(--header-text);
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .logo-text h1 {
+            color: var(--white);
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .logo-text p {
+            color: var(--light-color);
+            font-size: 0.9rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Menú móvil */
+        #mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            position: absolute;
+            top: 60px;
+            right: 20px;
+            background: var(--header-bg);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        #mobile-menu ul {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        #mobile-menu a {
+            font-size: 1rem;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Estilos responsivos */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none; /* Oculta el menú en pantallas pequeñas */
+            }
+
+            .mobile-menu-btn {
+                display: block; /* Muestra el botón hamburguesa */
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--hero-bg), url('https://images.unsplash.com/photo-1505751172876-fa1923c5c528?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: var(--hero-text);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1, .hero h2, .hero p {
+            color: #FFFFFF; /* Blanco puro para resaltar */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Sombra oscura para mejorar la legibilidad */
+        }
+
+        .hero h1 {
+            font-size: 3.5rem; /* Ajusta el tamaño si es necesario */
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center; /* Centra el botón horizontalmente */
+            margin-top: 20px;
+        }
+
+        .btn {
+         display: inline-block;
+         padding: 12px 30px;
+         background-color: #f5f5f5; /* Gris claro */
+         color: #333333; /* Texto gris oscuro */
+         border-radius: 50px;
+         text-decoration: none;
+         font-weight: 600;
+         transition: all 0.3s ease;
+         border: 2px solid #cccccc; /* Borde gris */
+        }
+
+        .btn-primary {
+          background: linear-gradient(135deg, #004aad, #0073e6); /* Azul profesional */
+         color: #ffffff; /* Texto blanco */
+         font-size: 1.2rem;
+         font-weight: bold;
+         padding: 15px 40px;
+         border-radius: 50px;
+         text-transform: uppercase;
+         box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+         transition: all 0.3s ease;
+        }
+
+
+        .btn-outline {  
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+       .btn:hover {
+         background-color: #e0e0e0; /* Gris más oscuro al pasar el cursor */
+          color: #000000; /* Texto negro */
+         transform: translateY(-3px);
+         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary:hover {
+         background: #003580; /* Azul más oscuro al pasar el cursor */
+         color: #ffffff;
+         transform: translateY(-3px);
+         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        /* About Section */
+        .section {
+            padding: 80px 0;
+            background-color: var(--about-bg);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            padding-bottom: 15px;
+            color: var(--about-title);
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-color);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--about-text);
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Addiction Info */
+        .addiction-info {
+            background-color: var(--addiction-bg);
+            padding: 60px 0;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+
+        .info-box {
+            background-color: var(--addiction-box-bg);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .info-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .info-box h3 {
+            color: var(--addiction-title);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-box h3 i {
+            color: var(--accent-color);
+        }
+
+        .info-box ul {
+            padding-left: 20px;
+        }
+
+        .info-box ul li {
+            margin-bottom: 10px;
+        }
+
+        /* Founder Section */
+        .founder {
+            background-color: var(--founder-bg);
+            padding: 80px 0;
+        }
+
+        .founder-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .founder-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .founder-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .founder-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .founder-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .founder-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--founder-title);
+        }
+
+        .founder-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* Director Section */
+        .director {
+            background-color: var (--director-bg);
+            padding: 80px 0;
+        }
+
+        .director-box {
+            background-color: var(--director-box-bg);
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .director-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 20px;
+            border: 5px solid var(--primary-color);
+        }
+
+        .director-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .director-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--director-title);
+        }
+
+        .director-box h4 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .director-box p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* Services */
+        .services {
+            background-color: var(--services-bg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            background-color: var(--services-icon-bg);
+            color: var(--white);
+            font-size: 2.5rem;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .service-content {
+            padding: 25px;
+        }
+
+        .service-content h3 {
+            color: var(--services-title);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .service-content ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .service-content ul li {
+            margin-bottom: 8px;
+        }
+
+        /* Temazcal Section */
+        .temazcal {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+
+        .temazcal-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .temazcal-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .temazcal-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .temazcal-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .temazcal-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .temazcal-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .temazcal-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* Alberca Section */
+        .alberca {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+
+        .alberca-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .alberca-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .alberca-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .alberca-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .alberca-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .alberca-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .alberca-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--text-color);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--testimonials-bg);
+            color: var(--testimonials-text);
+            padding: 80px 0;
+        }
+        /* Workshops */
+        .workshops {
+            background-color: var(--workshops-bg);
+            padding: 80px 0;
+        }
+
+        .workshops-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .workshop-card {
+            background-color: var(--workshops-card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .workshop-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .workshop-image {
+        height: 200px; /* Ajusta la altura del contenedor */
+        overflow: hidden; /* Oculta cualquier parte de la imagen que sobresalga */
+        border-radius: 10px; /* Opcional: redondea las esquinas */
+    }
+
+    .workshop-image img {
+        width: 100%; /* Asegura que la imagen ocupe todo el ancho del contenedor */
+        height: 100%; /* Asegura que la imagen ocupe toda la altura del contenedor */
+        object-fit: cover; /* Ajusta la imagen para que se recorte proporcionalmente y se vea completa */
+        transition: transform 0.3s ease; /* Agrega un efecto suave al hacer hover */
+    }
+
+    .workshop-image img:hover {
+        transform: scale(1.05); /* Amplía ligeramente la imagen al pasar el cursor */
+    }
+
+        .workshop-card:hover .workshop-image img {
+            transform: scale(1.1);
+        }
+
+        .workshop-content {
+            padding: 25px;
+        }
+
+        .workshop-content h3 {
+            color: var(--workshops-title);
+            margin-bottom: 15px<div class="workshop-image">;
+            font-size: 1.3rem;
+        }
+
+        .workshop-content p {
+            margin-bottom: 15px;
+        }
+
+        /* Self Assessment */
+        .assessment {
+            background-color: var(--assessment-bg);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .assessment-box {
+            background-color: var(--assessment-box-bg);
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .assessment-box h3 {
+            margin-bottom: 30px;
+            color: var(--assessment-title);
+        }
+
+        .assessment-questions {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .question:last-child {
+            border-bottom: none;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: var(--contact-bg);
+            padding: 80px 0;
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-info h3 {
+            color: var(--contact-title);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .contact-details {
+            margin-bottom: 30px;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .contact-detail i {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            width: 30px;
+        }
+
+        .contact-map {
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background-color: var(--primary-color);
+            color: var(--dark-color);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .submit-btn:hover {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Admission Form Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: #999;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .close-modal:hover {
+            color: var(--primary-color);
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .modal-subtitle {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            padding: 50px 0 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-direction: column; /* Cambia la dirección a columna para centrar todo verticalmente */
+            align-items: center; /* Centra horizontalmente */
+            text-align: center; /* Centra el texto */
+            gap: 20px; /* Agrega espacio entre los elementos */
+        }
+
+        .footer-logo {
+            margin-top: 20px; /* Ajusta el espacio superior */
+        }
+
+        .footer-logo .logo-placeholder {
+            width: 150px; /* Tamaño de la imagen */
+            height: 150px;
+            margin: 0 auto; /* Centra la imagen */
+            border-radius: 50%; /* Mantiene la imagen redonda */
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Agrega sombra */
+        }
+
+        .footer-logo h3 {
+            margin-top: 10px;
+            font-size: 1.5rem;
+            color: var(--white);
+        }
+
+        .footer-logo p {
+            font-size: 1rem;
+            color: var(--light-color);
+        }
+
+        .footer-bottom {
+            text-align: center; /* Centra el texto del desarrollador */
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: var(--light-color);
+            margin-top: 20px; /* Agrega espacio entre la imagen y el texto */
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            nav ul {
+                flex-direction: column; /* Cambia la dirección a columna */
+                gap: 5px; /* Reduce el espacio entre los elementos */
+                padding: 0;
+                margin: 0;
+            }
+
+            nav ul li {
+                width: 100%; /* Asegura que los elementos ocupen todo el ancho */
+                text-align: center; /* Centra el texto */
+            }
+
+            nav a {
+                font-size: 0.9rem; /* Reduce el tamaño de la fuente */
+                padding: 10px 0; /* Ajusta el padding para que sea más compacto */
+                display: block; /* Asegura que los enlaces ocupen todo el ancho */
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.3rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            nav ul {
+                gap: 3px; /* Reduce aún más el espacio entre los elementos */
+            }
+
+            nav a {
+                font-size: 0.8rem; /* Reduce el tamaño de la fuente para pantallas muy pequeñas */
+                padding: 8px 0; /* Ajusta el padding */
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .modal-content {
+                padding: 20px;
+            }
+        }
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: #999;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .close-modal:hover {
+            color: var(--primary-color);
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .modal-subtitle {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background-color: var(--primary-color);
+            color: var(--dark-color);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Instalaciones y Servicios */
+        .facilities {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .facility-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .facility-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .facility-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .facility-image img:hover {
+            transform: scale(1.05);
+        }
+
+        .facility-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .facility-content h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .facility-content p {
+            font-size: 1rem;
+            color: var(--text-color);
+        }
+    
+        .events-section {
+         display: none; /* Oculta completamente el apartado */
+        } 
+    </style>
+    <style>
+    /* Botón flotante de WhatsApp */
+    .whatsapp-float {
+        position: fixed;
+        bottom: 20px; /* Distancia desde la parte inferior */
+        right: 20px; /* Distancia desde la parte derecha */
+        background-color: #25d366; /* Color verde de WhatsApp */
+        color: white;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+        transform: scale(1.1); /* Aumenta ligeramente el tamaño al pasar el cursor */
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+    .whatsapp-float i {
+        font-size: 1.8rem; /* Tamaño del ícono */
+    }
+</style>
+<style>
+/* Estilos generales del header */
+header {
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Botón del menú hamburguesa */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Menú móvil */
+#menu {
+    display: flex;
+    flex-direction: row;
+}
+
+#menu ul {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+#menu ul li {
+    list-style: none;
+}
+
+#menu ul li a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    nav ul {
+        display: none; /* Oculta el menú en pantallas pequeñas */
+    }
+
+    .mobile-menu-btn {
+        display: block; /* Muestra el botón hamburguesa */
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background: var(--header-bg);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    #menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #menu ul li {
+        text-align: center;
+    }
+
+    #menu ul li a {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    #menu.show {
+        display: flex; /* Muestra el menú cuando se activa */
+    }
+}
+</style>
+<style>
+/* Videos Section */
+.videos {
+    background-color: var(--light-color);
+    padding: 80px 0;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas por fila en pantallas grandes */
+    gap: 30px;
+}
+
+.video-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.video-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.video-container:hover video {
+    transform: scale(1.05); /* Zoom al pasar el cursor */
+}
+
+.video-description {
+    padding: 15px;
+    text-align: center;
+}
+
+.video-description h3 {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.video-description p {
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+/* Responsivo: 1 columna en teléfonos */
+@media (max-width: 768px) {
+    .videos-grid {
+        grid-template-columns: 1fr; /* 1 columna por fila en pantallas pequeñas */
+    }
+}
+</style>
+<style>
+/* Redes sociales */
+.social-media {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.social-media h3 {
+    font-size: 1.5rem;
+    color: var(--contact-title);
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #f5f5f5;
+    color: #333;
+    font-size: 1.8rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon.facebook {
+    background-color: #1877f2; /* Azul de Facebook */
+    color: #fff;
+}
+
+.social-icon.instagram {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: #fff;
+}
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <div class="container header-container">
+        <div class="logo-container">
+            <div class="logo-placeholder">
+                <img src="imagenes de el centro/logo.png" alt="Logo CRREAD">
+            </div>
+            <div class="logo-text">
+                <h1>CRREAD ZONA UNO A.C.</h1>
+                <p>Cuautla, Morelos</p>
+            </div>
+        </div>
+        <button class="mobile-menu-btn" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav id="menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#adiccion">Adicción</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#talleres">Talleres</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>CRREAD ZONA UNO A.C.</h1>
+            <h2>CUAUTLA MORELOS</h2>
+            <h2>Centro de Rehabilitación y Recuperación para Enfermos de Alcoholismo y Drogadicción</h2>
+            <p>En CRREAD ZONA UNO A.C. Cuautla Morelos, trabajamos con responsabilidad, vocación y entrega para brindar una oportunidad real de cambio a quienes luchan contra las adicciones.</p>
+            <div class="cta-buttons">
+                <a href="#admission-form" class="btn btn-primary btn-large" id="open-admission-form">Solicita tu ingreso hoy mismo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Transformando vidas desde el corazón de Morelos</h3>
+                    <p>Somos una institución comprometida con la recuperación integral de nuestros usuarios, guiándolos con respeto, empatía y herramientas efectivas para reconstruir sus vidas.</p>
+                    <p>Contamos con un equipo profesional y un programa estructurado que ha demostrado resultados positivos a lo largo de los años. Aquí, cada persona es bienvenida con dignidad y esperanza, porque creemos firmemente que <strong>sí es posible volver a empezar</strong>.</p>
+                    <p>Nuestro trabajo se basa en la <strong>empatía, la disciplina, el respeto, la orientación profesional y el compromiso humano</strong> con cada residente y su familia. Porque creemos que <strong>todos merecen una segunda oportunidad</strong>.</p>
+                    <p><strong>NUETRA MISION</strong></p>
+                    <p class="mission-description">Ayudar a la comunidad con el problema de adicciones, inculcando como institución la recuperación y la rehabilitación en los adictos, siempre comprometidos con el ser humano, estando siempre en constante desarrollo para brindar un servicio humanitario y de calidad, dando como resultado una sociedad libre de adicciones.</p>
+                    <p><strong>NUETRA VISION</strong></p>
+                    <p class="mission-description">Ser reconocida a nivel internacional como una de las mejores opciones para la recuperación y rehabilitación de personas con problemas de adicciones, siendo identificados por la responsabilidad y sobre todo la calidad humana, contando por lo menos con una sucursal en cada estado de la República Mexicana.</p>
+                </div>
+                <div class="about-image">
+                    <img src="imagenes de el centro/Adiccionesfondo.jpg" alt="Equipo de CRREAD ZONA UNO">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Historia</h2>
+            </div>
+            <div class="founder-content">
+                <div class="founder-image">
+                    <img src="imagenes de el centro/DON DANIEL FLORES.jpg" alt="Daniel López Flores, fundador de CRREAD">
+                </div>
+                <div class="founder-text">
+                    <h3>Daniel López Flores - Fundador de CRREAD ZONA UNO A.C</h3>
+                    <p>La organización <strong>CRREAD</strong> fue fundada en el año <strong>1988</strong> por el señor <strong>Daniel López Flores</strong>, un hombre que, tras superar su propia experiencia con la adicción, decidió dedicar su vida a ayudar a quienes atravesaban el mismo sufrimiento.</p>
+                    <p>Comenzó en espacios humildes, con pocos recursos pero con una convicción firme: <strong>"el ser humano puede cambiar si se le da una oportunidad real"</strong>.</p>
+                    <p>A lo largo de los años, su visión creció hasta convertirse en una red nacional de centros CRREAD, presentes en diversos estados del país, reconocidos por su modelo comunitario de rehabilitación, su trabajo ético y su compromiso con el cambio social <strong>Dejandonos el gan lema de: VIVR PARA SERVIR </strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Section -->
+    <section class="director">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Director</h2>
+            </div>
+            <div class="director-box">
+                <div class="director-image">
+                    <img src="imagenes de el centro/leazet.jpeg" alt="Leazet Juventino Moreno Plascencia">
+                </div>
+                <h3>Leazet Juventino Moreno Plascencia</h3>
+                <h4>Director General del Centro de Rehabilitación</h4>
+                <h5 style="font-size: 2rem; font-weight: bold; color: var(--primary-color); text-align: center; text-transform: uppercase;">
+                    Nombre de la sucursal: UNIDAD ROBERTO ORTIZ CERVANTES
+                </h5>
+                <p>En la sucursal de <strong>CRREAD ZONA UNO A.C., Cuautla, Morelos</strong>, el director responsable es el <strong>Lic. Leazet Juventino Moreno Plascencia</strong>.</p>
+                <p>El director es el responsable de supervisar el funcionamiento integral del centro, coordinar al equipo de trabajo, vigilar el cumplimiento de los estándares terapéuticos, y mantener un ambiente seguro, estructurado y humano. Su liderazgo es fundamental para garantizar que cada residente reciba una atención digna, oportuna y transformadora.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Addiction Info -->
+    <section class="section" id="adiccion">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Qué es la Adicción?</h2>
+            </div>
+            <div class="addiction-info">
+                <div class="info-box">
+                    <h3><i class="fas fa-info-circle"></i> Definición</h3>
+                    <p>La <strong>adicción</strong> es una <strong>enfermedad crónica, progresiva y recurrente</strong> que afecta el <strong>cerebro y el comportamiento de las personas</strong>, alterando su manera de pensar, sentir y actuar. Se manifiesta como una <strong>necesidad compulsiva</strong> e incontrolable de consumir una sustancia o de realizar una conducta repetitiva, a pesar de las consecuencias negativas.</p>
+                    <p>La adicción <strong>no es una debilidad de carácter ni una falta de voluntad</strong>. Es una afección médica compleja que involucra múltiples factores: genéticos, emocionales, sociales y ambientales.</p>
+                </div>
+                <div class="info-box">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Señales comunes</h3>
+                    <ul>
+                        <li><strong>Pérdida de control</strong> sobre el uso o consumo</li>
+                        <li><strong>Negación</strong> del problema o minimización de sus consecuencias</li>
+                        <li><strong>Tolerancia creciente</strong>, es decir, necesidad de consumir más para obtener el mismo efecto</li>
+                        <li><strong>Síntomas de abstinencia</strong> cuando se intenta dejar la sustancia</li>
+                        <li>Aislamiento social, descuido personal y conflictos familiares</li>
+                        <li>Abandono de responsabilidades y cambios en la conducta</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3><i class="fas fa-lightbulb"></i> ¿Por qué es tan difícil dejar una adicción?</h3>
+                    <p>Porque la adicción no solo involucra el cuerpo, sino también la mente y las emociones. El cerebro genera una dependencia al efecto placentero o evasivo de la sustancia o conducta, y con el tiempo se modifica su estructura y funcionamiento.</p>
+                    <p>Por eso, dejar una adicción requiere mucho más que "fuerza de voluntad": necesita <strong>tratamiento especializado, contención emocional, herramientas terapéuticas, apoyo social y tiempo</strong>.</p>
+                </div>
+            </div>
+            <div class="info-box">
+                <h3><i class="fas fa-seedling"></i> La recuperación sí es posible</h3>
+                <p>En <strong>CRREAD ZONA UNO A.C.</strong>, entendemos que <strong>la adicción no define a la persona</strong>. A través de un modelo de tratamiento integral, ofrecemos a nuestros usuarios la oportunidad de <strong>reconstruir sus vidas</strong>, sanar sus relaciones y desarrollar nuevas formas de vivir libres de consumo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+            </div>
+            <p class="section-subtitle" style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Ofrecemos un programa de rehabilitación estructurado, humanista y multidisciplinario, que atiende de forma integral a las personas que luchan contra las adicciones.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Atención Psicológica Profesional</h3>
+                        <ul>
+                            <li><strong>Terapia Psicológica Individual:</strong> Espacios confidenciales con psicólogos capacitados.</li>
+                            <li><strong>Terapia Psicológica Grupal:</strong> Sesiones colectivas en ambiente guiado por un profesional.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Consejería Profesional En Adicciones</h3>
+                        <ul>
+                            <li><strong>Consejería Individual:</strong> Orientación uno a uno con consejeros capacitados y certificados ante la secretaria de educacion publica.</li>
+                            <li><strong>Consejería Grupal:</strong> Reuniones terapéuticas coordinadas.</li>
+                            <li><strong>Consejería Familiar:</strong> Intervenciones para reconstruir vínculos familiares.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Formación en Valores y Reflexión</h3>
+                        <ul>
+                            <li><strong>Lectura y análisis de textos:</strong> Desarrollo personal, autocuidado y vida saludable.</li>
+                            <li><strong>Dinámicas de introspección:</strong> Reflexión sobre historia de vida y decisiones.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Actividades Recreativas y Educativas</h3>
+                        <ul>
+                            <li><strong>Cine Debate:</strong> Películas con temáticas relacionadas a la superación personal.</li>
+                            <li><strong>Talleres de expresión artística:</strong> Pintura, dibujo, escritura o música.</li>
+                            <li><strong>Actividades lúdicas:</strong> Juegos y dinámicas grupales.</li>
+                            <li><strong>Alberca recreativa:</strong> Espacio para esparcimiento, relajación y socialización.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-life-ring"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Habilidades para la vida</h3>
+                        <ul>
+                            <li><strong>Talleres de habilidades psicosociales:</strong> Comunicación asertiva, gestión de emociones, solucion de problemas, redes de apoyo, personas significativas entre muchas habilidades que se le brindan a el usuario para el mantenimiento de la abstinencia.</li>
+                            <li><strong>Preparación para la reintegración social:</strong> Reconstrucción de planes de vida.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Atención médica básica</h3>
+                        <ul>
+                            <li><strong>Supervisión de salud:</strong> Control básico del estado físico.</li>
+                            <li><strong>Apoyo en procesos de desintoxicación:</strong> Acompañamiento durante abstinencia inicial por la doctora y la enfermera de cabezera.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temazcal Section -->
+    <section class="temazcal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Temazcal</h2>
+            </div>
+            <div class="temazcal-content">
+                <div class="temazcal-text">
+                    <h3>Terapia complementaria con Temazcal</h3>
+                    <p>El temazcal es un baño de vapor ancestral utilizado por diversas culturas mesoamericanas con fines terapéuticos y espirituales. Sus beneficios incluyen la desintoxicación profunda, la mejora del sistema respiratorio, el alivio de dolores musculares y articulares, y el fortalecimiento del sistema inmunológico.</p>
+                    <p>Para personas con adicciones, el temazcal puede ser una herramienta complementaria. A través de la sudoración intensa, ayuda a eliminar toxinas del cuerpo, lo que puede ser útil en procesos de recuperación. Además, el ambiente del temazcal, con su calor, oscuridad y uso de hierbas medicinales, favorece la introspección y el equilibrio emocional, aspectos clave en la rehabilitación.</p>
+                </div>
+                <div class="temazcal-image">
+                    <img src="imagenes de el centro/temazcal.jpg" alt="Temazcal en CRREAD">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alberca Section -->
+    <section class="alberca">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Alberca</h2>
+            </div>
+            <div class="alberca-content">
+                <div class="alberca-text">
+                    <h3>Espacio Recreativo y Terapéutico</h3>
+                    <p>La alberca del centro es un espacio diseñado para fomentar la relajación, la convivencia y el bienestar físico. Es utilizada tanto para actividades recreativas como para terapias acuáticas, que ayudan a reducir el estrés, mejorar la circulación y fortalecer el cuerpo.</p>
+                    <p>Además, las actividades en la alberca promueven la integración social entre los residentes, creando un ambiente positivo y motivador para su proceso de recuperación.</p>
+                </div>
+                <div class="alberca-image">
+                    <img src="imagenes de el centro/alberca01 (1).jpeg" alt="Alberca en CRREAD">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Dany dino section -->
+    <section class="alberca">
+        <div class="container">
+            <div class="section-title">
+                <h2>DANY Y DINO</h2>
+            </div>
+            <div class="alberca-content">
+                <div class="alberca-text">
+                    <h3>DANY Y DINO CONTRA LAS ADICCIONES</h3>
+                    <p>Las botargas Dani y Dino forman parte de nuestras actividades de prevención y concientización en escuelas, plazas públicas y eventos comunitarios. A través de dinámicas lúdicas y mensajes claros, transmiten a niños, jóvenes y familias la importancia de decir NO a las drogas y al alcohol, fomentando estilos de vida saludables y reforzando valores de prevención desde edades tempranas.</p>
+                </div>
+                <div class="alberca-image">
+                    <img src="imagenes de el centro/dani y dino.jpg" alt="Alberca en CRREAD">
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+   <!-- Workshops -->
+    <section class="workshops" id="talleres">
+        <div class="container">
+            <div class="section-title">
+                <h2>Talleres que Brindamos</h2>
+            </div>
+            <p class="section-subtitle" style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">Nuestros talleres ocupacionales ayudan a los residentes a desarrollar habilidades prácticas y creativas como parte de su proceso de recuperación.</p>
+            
+            <div class="workshops-grid">
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/garra.jpeg" alt="Taller de Carpintería">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Carpintería</h3>
+                        <p>Enseñamos las técnicas básicas de carpintería para crear muebles y objetos funcionales. Los participantes aprenden a trabajar con madera, usar herramientas y desarrollar proyectos prácticos.</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/hojalateria.jpeg" alt="Taller de Hojalatería">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Hojalatería</h3>
+                        <p>Los residentes aprenden a trabajar con láminas metálicas para crear y reparar objetos. Este taller fomenta la precisión, paciencia y desarrollo de habilidades manuales.</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/bolsas.jpg" alt="Taller de Mecánica">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Bolsas</h3>
+                        <p>El taller de bolsas es una actividad terapéutica y productiva en la que los usuarios desarrollan habilidades manuales, disciplina y creatividad. A través de la elaboración de artesanías, fortalecen su autoestima, encuentran una forma positiva de ocupar su tiempo y adquieren conocimientos que pueden convertirse en una fuente de ingresos al reintegrarse a la sociedad..</p>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="imagenes de el centro/manualidades.jpg"alt="taller de manualidades ">
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Taller de Manualidades</h3>
+                        <p>Espacio creativo donde se trabajan diversas técnicas artesanales como pintura, tejido, cerámica y más. Este taller ayuda a expresar emociones y desarrollar la creatividad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimonios Reales</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Llegué sin esperanza, sin fe en mí mismo. Hoy tengo trabajo, familia y, sobre todo, libertad interior. CRREAD me enseñó a vivir de nuevo.
+                    </div>
+                    <div class="testimonial-author">
+                        — Miguel, 38 años, egresado en 2021
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Nunca pensé que mi hijo se recuperaría. Hoy ayuda a otros. Esta casa salvó su vida.
+                    </div>
+                    <div class="testimonial-author">
+                        — Doña Rosa, madre de usuario
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        En CRREAD encontré más que un tratamiento, encontré una familia que me apoyó en mi proceso de recuperación.
+                    </div>
+                    <div class="testimonial-author">
+                        — Carlos, 42 años, egresado en 2020
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="videos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Videos de Nuestro Centro</h2>
+            </div>
+            <div class="videos-grid">
+                <!-- Video 1 -->
+                <div class="video-card">
+                    <div class="video-container">
+                        <video src="videos crread/combate.mp4" muted></video>
+                    </div>
+                    <div class="video-description">
+                        <h3>CLASES DE COMBATE</h3>
+                        <p>Las clases de combate ayudan a los usuarios a mejorar su condición física, disciplina y autocontrol. Esta actividad fortalece la mente y el cuerpo, canaliza la energía de manera positiva y fomenta valores como el respeto y el trabajo en equipo, contribuyendo a su proceso de rehabilitación.</p>
+                    </div>
+                </div>
+                <!-- Video 2 -->
+                <div class="video-card">
+                    <div class="video-container">
+                        <video src="videos crread/sepuedemostrar.mp4" muted></video>
+                    </div>
+                    <div class="video-description"></div>
+                         <h4>CLASES DE COMBATE</h4>
+                        <p>Las clases de combate ayudan a los usuarios a mejorar su condición física, disciplina y autocontrol. Esta actividad fortalece la mente y el cuerpo, canaliza la energía de manera positiva y fomenta valores como el respeto y el trabajo en equipo, contribuyendo a su proceso de rehabilitación.</p>
+                    </div>
+                </div>
+
+    </section>
+                    
+   <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contacto</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Visítanos o contáctanos</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Carretera poblado a el hospital #79, Col. 10 de abril, Cuautla, Morelos</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Director: 735-136-66-06 / Secretario: 777-515-80-30</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span>crreadleazet01@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.23456789!2d-98.9546789!3d18.8123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDQ4JzQ0LjQiTiA5OMKwNTcnMTYuOCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-placeholder">
+                            <img src="imagenes de el centro/frente.jpg" alt="Logo CRREAD">
+                        </div>
+                        <h3>CRREAD ZONA UNO A.C.</h3>
+                        <p>Centro de Rehabilitación y Recuperación para Enfermos de Alcoholismo y Drogadicción</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-links">
+                        <h4>Enlaces rápidos</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#nosotros">Nosotros</a></li>
+                            <li><a href="#adiccion">Adicción</a></li>
+                            <li><a href="#servicios">Servicios</a></li>
+                            <li><a href="#talleres">Talleres</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-links">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> Cuautla, Morelos</li>
+                            <li><i class="fas fa-phone-alt"></i> 735-136-66-06</li>
+                            <li><i class="fas fa-envelope"></i> crreadleazet01@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-social">
+                        <h4>Síguenos</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/profile.php?id=61559995748026" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/crreadzonauno_a.c_cuautla/"_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/527351366606" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CRREAD ZONA UNO A.C. - Todos los derechos reservados</p>
+                <p>"La recuperación es posible cuando hay voluntad, apoyo y un camino claro. En CRREAD ZONA UNO A.C., ese camino comienza contigo."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admission Form Modal -->
+    <div class="modal" id="admission-form">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h3 class="modal-title">Solicitud de Ingreso - CRREAD ZONA UNO A.C.</h3>
+            <p class="modal-subtitle">"Por favor completa este formulario para iniciar tu proceso de admisión. Toda la información será tratada con absoluta confidencialidad."</p>
+            
+            <form id="admission-form-data">
+                <div class="form-group">
+                    <label for="full-name">Nombre completo del solicitante</label>
+                    <input type="text" id="full-name" name="full-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Edad del solicitante</label>
+                    <input type="number" id="age" name="age" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Sexo</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                        <option value="otro">Prefiero no decirlo</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone-number">Teléfono de contacto (celular o fijo)</label>
+                    <input type="tel" id="phone-number" name="phone-number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email-optional">Correo electrónico (opcional)</label>
+                    <input type="email" id="email-optional" name="email-optional">
+                </div>
+                
+                <div class="form-group">
+                    <label for="applicant-type">¿Es usted quien busca ayuda o está llenando este formulario para otra persona?</label>
+                    <select id="applicant-type" name="applicant-type" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="yo">Soy la persona que busca ayuda</option>
+                        <option value="familiar">Soy familiar/amigo</option>
+                        <option value="institucion">Soy autoridad o institución</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="patient-name-group" style="display: none;">
+                    <label for="patient-name">Nombre de la persona que requiere atención</label>
+                    <input type="text" id="patient-name" name="patient-name">
+                </div>
+                
+                <div class="form-group" id="patient-age-group" style="display: none;">
+                    <label for="patient-age">Edad aproximada de la persona a ingresar</label>
+                    <input type="number" id="patient-age" name="patient-age">
+                </div>
+                
+                <div class="form-group">
+                    <label for="addiction-type">¿Qué tipo de adicción presenta la persona?</label>
+                    <select id="addiction-type" name="addiction-type" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="alcohol">Alcohol</option>
+                        <option value="drogas">Drogas</option>
+                        <option value="ambas">Ambas</option>
+                        <option value="no-seguro">No estoy seguro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" id="drugs-specify-group" style="display: none;">
+                    <label for="drugs-specify">Especifique qué tipo de drogas</label>
+                    <input type="text" id="drugs-specify" name="drugs-specify">
+                </div>
+                
+                <div class="form-group">
+                    <label for="consumption-time">Tiempo aproximado de consumo</label>
+                    <input type="text" id="consumption-time" name="consumption-time" placeholder="Ej. '2 años', 'Desde los 18'" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="previous-treatment">¿La persona ha estado en rehabilitación anteriormente?</label>
+                    <select id="previous-treatment" name="previous-treatment" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="si">Sí</option>
+                        <option value="no">No</option>
+                        <option value="no-se">No sé</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="reason">Motivo por el cual solicita el ingreso</label>
+                    <textarea id="reason" name="reason" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="voluntary">¿Hay disposición para recibir tratamiento de forma voluntaria?</label>
+                    <select id="voluntary" name="voluntary" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="si">Sí</option>
+                        <option value="no">No</option>
+                        <option value="parcial">Parcial / depende de la situación</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="observations">Observaciones adicionales o información importante que quieras compartir</label>
+                    <textarea id="observations" name="observations"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="contact-permission" name="contact-permission" required>
+                        Sí, autorizo el contacto vía teléfono o WhatsApp
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Enviar solicitud</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content" style="text-align: center;">
+            <button class="close-modal">&times;</button>
+            <div style="font-size: 4rem; color: var(--success-color); margin-bottom: 20px;">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title">¡Gracias por confiar en nosotros!</h3>
+            <p style="margin-bottom: 20px;">Hemos recibido tu solicitud y nos pondremos en contacto contigo lo antes posible.</p>
+            <p>En caso de emergencia, también puedes llamarnos directamente al <strong>735-136-66-06</strong>.</p>
+        </div>
+    </div>
+
+    <script>
+        // Toggle admission form fields based on applicant type
+        document.getElementById('applicant-type').addEventListener('change', function() {
+            const patientNameGroup = document.getElementById('patient-name-group');
+            const patientAgeGroup = document.getElementById('patient-age-group');
+            
+            if (this.value === 'familiar' || this.value === 'institucion') {
+                patientNameGroup.style.display = 'block';
+                patientAgeGroup.style.display = 'block';
+                document.getElementById('patient-name').required = true;
+                document.getElementById('patient-age').required = true;
+            } else {
+                patientNameGroup.style.display = 'none';
+                patientAgeGroup.style.display = 'none';
+                document.getElementById('patient-name').required = false;
+                document.getElementById('patient-age').required = false;
+            }
+        });
+
+        // Toggle drug specification field
+        document.getElementById('addiction-type').addEventListener('change', function() {
+            const drugsSpecifyGroup = document.getElementById('drugs-specify-group');
+            
+            if (this.value === 'drogas') {
+                drugsSpecifyGroup.style.display = 'block';
+                document.getElementById('drugs-specify').required = true;
+            } else {
+                drugsSpecifyGroup.style.display = 'none';
+                document.getElementById('drugs-specify').required = false;
+            }
+        });
+
+        // Modal handling
+        const openAdmissionButtons = document.querySelectorAll('[id^="open-admission-form"]');
+        const admissionModal = document.getElementById('admission-form');
+        const successModal = document.getElementById('success-modal');
+        const closeButtons = document.querySelectorAll('.close-modal');
+
+        openAdmissionButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                admissionModal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        closeButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                admissionModal.style.display = 'none';
+                successModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        window.addEventListener('click', function(e) {
+            if (e.target === admissionModal) {
+                admissionModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+            if (e.target === successModal) {
+                successModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Form submission
+        document.getElementById('admission-form-data').addEventListener('submit', function(e) {
+            e.preventDefault();
+            admissionModal.style.display = 'none';
+            successModal.style.display = 'block';
+            this.reset();
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
